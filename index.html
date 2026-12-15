@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Younes Neche · Projets</title>
+  <meta name="description" content="Index des projets publics de Younes Neche, étudiant en BUT Informatique : back-end, DevOps, bots, bases de données.">
+  <meta property="og:title" content="Younes Neche · Projets">
+  <meta property="og:description" content="Projets perso et universitaires : Python, Java, C, JavaScript, Docker.">
+  <meta property="og:url" content="https://yns0x.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#featured">Aller aux projets</a>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="handle">github.com/<span id="handle">yns0x</span></p>
+      <h1 id="name">Younes Neche</h1>
+      <p class="role" id="role"></p>
+      <p class="bio" id="bio"></p>
+      <p class="status" id="status" hidden><span class="dot" aria-hidden="true"></span><span id="status-text"></span></p>
+      <nav class="links" id="links" aria-label="Liens"></nav>
+      <p class="stats" id="stats" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="featured" aria-labelledby="featured-title">
+      <h2 id="featured-title">À la une</h2>
+      <div class="grid grid--featured" id="featured-list"></div>
+    </section>
+
+    <section id="others" aria-labelledby="others-title">
+      <div class="section-head">
+        <h2 id="others-title">Autres projets</h2>
+        <div class="filters" id="filters" role="group" aria-label="Filtrer par type"></div>
+      </div>
+      <div class="grid" id="others-list"></div>
+      <p class="empty" id="others-empty" hidden>Aucun projet dans cette catégorie.</p>
+    </section>
+
+    <section id="extra" aria-labelledby="extra-title" hidden>
+      <h2 id="extra-title">Autres dépôts publics</h2>
+      <ul class="extra-list" id="extra-list"></ul>
+    </section>
+
+    <noscript>
+      <p class="empty">Cette page a besoin de JavaScript pour afficher les projets.
+        Tous mes dépôts sont aussi sur <a href="https://github.com/yns0x?tab=repositories">github.com/yns0x</a>.</p>
+    </noscript>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Liste mise à jour automatiquement depuis l'API GitHub ·
+      <a href="https://github.com/yns0x/yns0x.github.io">code source du site</a></p>
+  </footer>
+</body>
+</html>

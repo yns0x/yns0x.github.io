@@ -1,0 +1,322 @@
+{
+  "profile": {
+    "name": "Younes Neche",
+    "role": "Étudiant en BUT Informatique · Back-end & DevOps",
+    "bio": "En 2e année de BUT Informatique à l'IUT de Paris – Rives de Seine. J'aime construire des services complets, du code au déploiement : API, bots, bases de données, Docker et Nginx sur VPS.",
+    "status": "Recherche un stage de 8 à 10 semaines (avril – juillet 2027)",
+    "github": "yns0x",
+    "links": [
+      {
+        "label": "Portfolio",
+        "url": "https://yns.codes"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/younesn/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/yns0x"
+      },
+      {
+        "label": "E-mail",
+        "url": "mailto:younes.r.neche@gmail.com"
+      }
+    ]
+  },
+  "categories": {
+    "perso": "Projet perso",
+    "but": "BUT · SAÉ",
+    "cyber": "Cybersécurité",
+    "autre": "Test & ressources"
+  },
+  "hidden": [
+    "yns0x",
+    "yns0x.github.io",
+    "hp-aws-tools"
+  ],
+  "projects": [
+    {
+      "repo": "crypto-market-monitor",
+      "aliases": [
+        "yo"
+      ],
+      "title": "Crypto Market Monitor",
+      "pitch": "Tableau de bord crypto temps réel avec API REST, export d'indicateurs techniques et portefeuille fictif piloté par une stratégie quantitative.",
+      "category": "perso",
+      "year": 2026,
+      "featured": true,
+      "highlights": [
+        "Repli automatique Binance → Coinbase → Kraken",
+        "Même code en local (WebSocket) et sur Vercel (HTTP)",
+        "Stratégie testée sans biais d'anticipation · 40 tests pytest"
+      ],
+      "tags": [
+        "Python",
+        "aiohttp",
+        "WebSocket",
+        "API REST",
+        "Vercel",
+        "pytest"
+      ],
+      "demo": "https://crypto-market-monitor-yns0x.vercel.app/"
+    },
+    {
+      "repo": "iutdle",
+      "aliases": [
+        "IUTdle"
+      ],
+      "title": "IUTdle",
+      "pitch": "Jeu façon Wordle pour la promo : une manche par heure, identique pour tous, avec un bot Discord qui rappelle les joueurs.",
+      "category": "perso",
+      "context": "En production",
+      "year": 2026,
+      "featured": true,
+      "highlights": [
+        "Tirage déterministe : aucun serveur de jeu",
+        "API Flask + bot Discord + SQLite",
+        "Déployé sur VPS : Docker, Nginx, SSL"
+      ],
+      "tags": [
+        "JavaScript",
+        "Python",
+        "Flask",
+        "SQLite",
+        "Docker",
+        "Nginx"
+      ],
+      "demo": "https://iutdle.yns.codes/"
+    },
+    {
+      "repo": "sae-202-graphes-dependances",
+      "aliases": [
+        "SAE2-02"
+      ],
+      "title": "Graphes de dépendances",
+      "pitch": "Import de diagrammes PlantUML, graphe orienté des dépendances entre classes et analyse de l'impact d'une modification.",
+      "category": "but",
+      "context": "SAÉ 2.02 · équipe de 4",
+      "year": 2026,
+      "featured": true,
+      "highlights": [
+        "Liste et matrice d'adjacence derrière une même interface",
+        "Algorithmes de dépendants directs et élargis",
+        "48 tests JUnit au vert"
+      ],
+      "tags": [
+        "Java",
+        "JUnit",
+        "POO",
+        "PlantUML"
+      ]
+    },
+    {
+      "repo": "discord-gacha-bot",
+      "aliases": [
+        "Peace-Bot"
+      ],
+      "title": "Discord Gacha Bot",
+      "pitch": "Bot de jeu de collection : tirages par rareté, économie, échanges entre joueurs, raids, duels classés et expéditions.",
+      "category": "perso",
+      "year": 2025,
+      "featured": true,
+      "highlights": [
+        "Environ 25 tables SQLite (inventaires, échanges, raids…)",
+        "Tirages pondérés avec système de pity",
+        "Cartes générées à la volée avec Pillow"
+      ],
+      "tags": [
+        "Python",
+        "discord.py",
+        "SQLite",
+        "Pillow"
+      ]
+    },
+    {
+      "repo": "honeytoken-watchdog",
+      "aliases": [
+        "honeytoken_watchdog"
+      ],
+      "title": "Honeytoken Watchdog",
+      "pitch": "Détection d'intrusion par honeytokens : de fausses clés AWS servent d'appât et chaque utilisation déclenche une alerte.",
+      "category": "cyber",
+      "year": 2026,
+      "featured": true,
+      "highlights": [
+        "Dépôt public leurre avec clés piégées",
+        "Capture de l'IP et du User-Agent des bots",
+        "Relais Canarytokens → alertes Discord"
+      ],
+      "tags": [
+        "Python",
+        "Flask",
+        "Webhooks",
+        "Sécurité"
+      ]
+    },
+    {
+      "repo": "meme-battle",
+      "aliases": [
+        "MakeItMemesModded"
+      ],
+      "title": "Meme Battle",
+      "pitch": "Jeu de mèmes multijoueur dans le navigateur : légender une image, voter, grimper au classement.",
+      "category": "perso",
+      "year": 2026,
+      "featured": true,
+      "highlights": [
+        "Salles temps réel avec Socket.IO",
+        "Moteur de jeu découplé du réseau",
+        "Images compressées côté navigateur"
+      ],
+      "tags": [
+        "Node.js",
+        "Express",
+        "Socket.IO",
+        "Canvas"
+      ]
+    },
+    {
+      "repo": "sae-201-memory-game",
+      "aliases": [
+        "SAE-IHM"
+      ],
+      "title": "Memory Game",
+      "pitch": "Jeu de memory en JavaScript modulaire : une dizaine de modes (chaos, vies, contre la montre…), boutique et scores via API.",
+      "category": "but",
+      "context": "SAÉ 2.01 · équipe de 4",
+      "year": 2026,
+      "tags": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "API REST"
+      ],
+      "demo": "pages"
+    },
+    {
+      "repo": "sae-104-base-de-donnees",
+      "aliases": [
+        "SAEWEB1"
+      ],
+      "title": "Analyse d'une base de données d'entreprise",
+      "pitch": "Site-rapport : qualité des données, requêtes SQL métier et indicateurs de pilotage pour une entreprise fictive.",
+      "category": "but",
+      "context": "SAÉ 1.04 · équipe de 4",
+      "year": 2025,
+      "tags": [
+        "SQL",
+        "HTML",
+        "CSS"
+      ],
+      "demo": "pages"
+    },
+    {
+      "repo": "sae-103-poste-linux",
+      "aliases": [
+        "SaeSystemeVM"
+      ],
+      "title": "Poste de développement Linux",
+      "pitch": "Installation documentée d'un poste Ubuntu virtualisé pour le développement web, avec serveur Apache.",
+      "category": "but",
+      "context": "SAÉ 1.03 · trinôme",
+      "year": 2026,
+      "tags": [
+        "Linux",
+        "VirtualBox",
+        "Apache",
+        "Bootstrap"
+      ],
+      "demo": "pages"
+    },
+    {
+      "repo": "sae-crazy-circus",
+      "aliases": [
+        "SAE2"
+      ],
+      "title": "Crazy Circus en C",
+      "pitch": "Jeu de société en console : génération des situations par l'algorithme de Heap, saisie robuste, modules documentés.",
+      "category": "but",
+      "context": "SAÉ · semestre 1",
+      "year": 2026,
+      "tags": [
+        "C",
+        "CMake",
+        "Algorithmique"
+      ]
+    },
+    {
+      "repo": "but1-sae",
+      "aliases": [
+        "Projets-BUT1"
+      ],
+      "title": "Gestion de la scolarité (SAÉ 1.01)",
+      "pitch": "Interpréteur de commandes en C : inscriptions, notes, jurys avec compensations, bilans d'année.",
+      "category": "but",
+      "context": "SAÉ 1.01",
+      "year": 2025,
+      "tags": [
+        "C"
+      ]
+    },
+    {
+      "repo": "rsa-cli-c",
+      "aliases": [
+        "chiffrementRSA"
+      ],
+      "title": "RSA en ligne de commande",
+      "pitch": "Génération de clés, chiffrement et déchiffrement RSA en C, sans bibliothèque externe.",
+      "category": "cyber",
+      "year": 2026,
+      "tags": [
+        "C",
+        "Cryptographie"
+      ]
+    },
+    {
+      "repo": "test-technique-trustia",
+      "aliases": [
+        "careers-project1-trustia"
+      ],
+      "title": "Test technique Trustia",
+      "pitch": "Exercice d'algorithmique en Python et CRUD paginé de produits avec Django.",
+      "category": "autre",
+      "context": "Test de recrutement",
+      "year": 2026,
+      "tags": [
+        "Python",
+        "Django"
+      ]
+    },
+    {
+      "repo": "but-corrections-tp",
+      "aliases": [
+        "Aide-IUT"
+      ],
+      "title": "Corrections commentées des TP",
+      "pitch": "Corrections de TP de 1re année expliquées pas à pas pour les étudiants de l'IUT.",
+      "category": "autre",
+      "context": "Ressource partagée",
+      "year": 2025,
+      "tags": [
+        "C",
+        "HTML",
+        "CSS"
+      ]
+    },
+    {
+      "repo": "supportlab-correction",
+      "aliases": [],
+      "title": "SupportLab (contribution)",
+      "pitch": "Application Flask de gestion de tickets : ajout des routes de rapports et de réglages.",
+      "category": "autre",
+      "context": "Contribution",
+      "year": 2026,
+      "tags": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ]
+    }
+  ]
+}
